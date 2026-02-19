@@ -1,0 +1,7 @@
+{
+  "name": "aijaz baloch",
+  "description": "A premium sea food stock management dashboard for ST Traders, featuring inward/outward tracking, variant-level inventory control, and advanced reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
